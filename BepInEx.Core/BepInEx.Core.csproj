@@ -9,9 +9,9 @@
     <ItemGroup>
         <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All"/>
         <PackageReference Include="HarmonyX" Version="2.10.2" />
-        <PackageReference Include="MonoMod.RuntimeDetour" Version="25.3.4-star" />
+        <PackageReference Include="MonoMod.RuntimeDetour" Version="25.4.0-alpha.dev" />
         <PackageReference Include="SemanticVersioning" Version="2.0.2"/>
-        <PackageReference Include="MonoMod.Utils" Version="25.0.12-star"/>
+        <PackageReference Include="MonoMod.Utils" Version="25.0.15-alpha.dev"/>
     </ItemGroup>
     <ItemGroup>
         <Compile Remove="Contract\IPlugin.cs"/>
